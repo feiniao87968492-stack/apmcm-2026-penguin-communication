@@ -1,0 +1,45 @@
+\section{Sensitivity analysis}
+\subsection{Do the call types change rank under noise?}
+The two-voice call has the longest median range in Table 9, yet the two mechanisms place its +3 dB radius on opposite sides of 100 m. We examine whether the ranking and the 100 m decision survive intermediate assumptions. Let $\lambda$ denote the fraction of the modeled behavioral loss that occurs. With natural and control probabilities $p_N,p_C$ by 30 s, we use
+\[
+ p_\lambda(d)=p_N(d)-\lambda\left[1-\frac{I_c(r(d))}{I_c(1)}\right]
+                   \max\{p_N(d)-p_C(d),0\}.
+\]
+At $\lambda=0$ only fidelity changes. At $\lambda=1$ the full information loss applies. The radius is the last point in the uninterrupted sequence from 20 m at which both $F_M\geq f$ and $p_\lambda\geq b$ hold. The grid ends at 150 m and has 0.5 m spacing.
+
+We cross five noise increments and five transfer fractions (Figure 7) with independent choices of $f,b\in\{0.45,0.50,0.55\}$. Each of the 225 settings uses the same 10,000 weather and refit draws for all calls. We fix the response model, group size of eight, context weights and vocal transition estimates. The +3 dB field scenario with $\lambda=1$ and $f=b=0.50$ anchors the paired comparisons.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\includegraphics[width=\linewidth]{core_figure7.pdf}\\
+{\small Figure 7. Median 30 s radius in metres with both floors at 0.50. Each column fixes the noise increment while each row fixes the transfer fraction. A median of 150 m reaches the grid limit. At zero added noise, changing the transfer fraction has no effect.}
+\end{minipage}\end{center}
+
+\textbf{The ranking persists across the grid.} The median radius decreases from two-voice to modulated to flat in 197 settings. Two-voice and modulated tie in the remaining 28, ten at the 150 m limit and eighteen at 125.5 m under the stricter response floor. Flat ranks last throughout. The counts describe this grid, which includes repeated clean cases, and carry no field frequency interpretation.
+
+\textbf{The cost of added noise depends on transfer.} At the nominal floors, increasing noise from +1.5 to +3 dB reduces the two-voice median by 18.5 m under full transfer. The next 1.5 dB increment costs 11 m. With acoustic loss alone the corresponding changes are 4 and 12.5 m, with the first comparison limited by the 150 m ceiling. A single loss rate in metres per decibel would obscure both effects.
+
+\clearpage
+\subsection{Which assumptions change the 100 m decision?}
+For each perturbation we subtract the reference radius within each draw. At full transfer, raising the response floor from 0.50 to 0.55 shortens the two-voice median radius from 93 to 79.5 m. Relaxing it to 0.45 extends the median to 106 m. These three medians hold at all three fidelity floors. The active constraint changes with the mechanism. At zero transfer and $b=0.50$, tightening the fidelity floor from 0.50 to 0.55 cuts the two-voice median from 146 to 132.5 m.
+
+\begin{center}\begin{minipage}{\linewidth}\centering
+\includegraphics[width=\linewidth]{core_figure8.pdf}\\
+{\small Figure 8. One parameter changes at a time from +3 dB, full transfer and both floors at 0.50. Labels give median paired changes in metres. Whiskers span the 5th to 95th percentiles and can fall inside the marker. Positive changes extend the qualifying sequence.}
+\end{minipage}\end{center}
+
+\begin{center}\small
+\begin{tabular}{crrrr}
+\toprule
+$\lambda$ & Median radius (m) & 5th--95th (m) & Median $p_\lambda(100)$ & Reach 100 m (\%)\\
+\midrule
+0    & 146.0 & 144.5--148.0 & 0.5772 & 100.00\\
+0.25 & 130.5 & 130.0--131.0 & 0.5514 & 100.00\\
+0.50 & 110.0 & 109.5--111.0 & 0.5255 & 100.00\\
+0.75 &  99.5 &  99.0--100.5 & 0.4997 &  43.33\\
+1    &  93.0 &  92.0--94.0  & 0.4739 &   0.00\\
+\bottomrule
+\end{tabular}\\[3pt]
+Table 13. Two-voice calls at +3 dB with $f=b=0.50$. The final column counts draws meeting both requirements at every node through 100 m, divided by 10,000.
+\end{center}
+
+At $\lambda=0.75$, the modeled group response probability at 100 m is close to one half, yet only 4,333 draws meet the entire planning rule. At half transfer all draws qualify, and at full transfer none qualify. This makes 100 m a useful additional distance for paired noise and playback measurements. The percentile ranges condition on the fitted behavioral and vocal models and omit uncertainty in the transfer fraction itself. \href{https://github.com/feiniao87968492-stack/apmcm-2026-penguin-communication/blob/main/results/planning_sensitivity.csv}{Full factorial results}.

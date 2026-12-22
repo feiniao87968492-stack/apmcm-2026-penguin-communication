@@ -12,11 +12,11 @@
 \setlength{\parskip}{5pt}
 \setlength{\parindent}{0pt}
 \newcommand{\callname}[1]{\textsc{#1}}
-\newcommand{\evidence}[2]{\href{https://github.com/feiniao87968492-stack/apmcm-2026-problem-c/blob/41f7153643d6098940507a8682c2bcbb4d64f97f/#1}{#2}}
-\newcommand{\coreevidence}[2]{\href{https://github.com/feiniao87968492-stack/apmcm-2026-problem-c/blob/0b74512/#1}{#2}}
-\newcommand{\followupevidence}[2]{\href{https://github.com/feiniao87968492-stack/apmcm-2026-problem-c/blob/d21e3e5/#1}{#2}}
-\newcommand{\mechanismevidence}[2]{\href{https://github.com/feiniao87968492-stack/apmcm-2026-problem-c/blob/83fcd5f9d38e8e3096b852ed4fc39931168dff17/#1}{#2}}
-\newcommand{\monitoringevidence}[2]{\href{https://github.com/feiniao87968492-stack/apmcm-2026-problem-c/blob/c941a0713ac8305839d7d8a2c258a987df5d9523/#1}{#2}}
+\newcommand{\evidence}[2]{\href{https://github.com/feiniao87968492-stack/apmcm-2026-penguin-communication/blob/41f7153643d6098940507a8682c2bcbb4d64f97f/#1}{#2}}
+\newcommand{\coreevidence}[2]{\href{https://github.com/feiniao87968492-stack/apmcm-2026-penguin-communication/blob/0b74512/#1}{#2}}
+\newcommand{\followupevidence}[2]{\href{https://github.com/feiniao87968492-stack/apmcm-2026-penguin-communication/blob/d21e3e5/#1}{#2}}
+\newcommand{\mechanismevidence}[2]{\href{https://github.com/feiniao87968492-stack/apmcm-2026-penguin-communication/blob/83fcd5f9d38e8e3096b852ed4fc39931168dff17/#1}{#2}}
+\newcommand{\monitoringevidence}[2]{\href{https://github.com/feiniao87968492-stack/apmcm-2026-penguin-communication/blob/c941a0713ac8305839d7d8a2c258a987df5d9523/#1}{#2}}
 \input{results.tex}
 \begin{document}
 
@@ -87,8 +87,12 @@ We evaluate the index across the stochastic propagation scenarios and use the pr
 
 Pilot quiet windows during mapped foraging activity or reroute vessels around those areas when navigation permits. Compare usual operations with the pilot under comparable sea states and group contexts. Measure calibrated noise levels and spectra at receiver positions, and compare recorded responses to paired natural and control playbacks with counterbalanced presentation order. For the +3 dB two-voice scenario, place validation playbacks around the modeled 93 m and 146 m crossings to test whether behavioral loss accompanies reduced acoustic fidelity. Use the modeled distances as conditional planning inputs, with any operating buffer subject to local noise and behavioral calibration. Record acquisition identifiers, contexts and playback order. The earlier monitoring, noise, carryover and trial-design comparisons remain available in the supporting analyses. \coreevidence{README.md}{Supporting analyses and reproduction}.
 
+\clearpage
+\input{sensitivity.tex}
+
+\clearpage
 \section{Limitations and reproducibility}
-Sparse responses limit precision for behavior combinations and onset times. The integrated index combines separate propagation and playback experiments. Weather quantiles depend on the transfer of a dam fit to False Bay. The noise scenarios use a hypothesized link from receiver variance to vocal transition information and then to response probability. The public recordings include one waveform example per call type. An earlier sea-surface archive provides call codes and behavioral context \cite{earliersurface}. An independent acoustic validation needs waveform or spectral records linked to all three labels and acquisition groups. Data02 provides no verified stimulus order, so presentation-order and carryover effects are unestimated. The \href{https://github.com/feiniao87968492-stack/apmcm-2026-problem-c/blob/aaaff78e98df91bc998fa1359171050e7b1967a8/docs/data-audit.md\#playback-design-and-order-recoverability}{versioned playback audit} documents the available design fields. The repository provides code and results. The specification records resampling counts and seeds for each analysis.
+Sparse responses limit precision for behavior combinations and onset times. The integrated index combines separate propagation and playback experiments. Weather quantiles depend on the transfer of a dam fit to False Bay. The noise scenarios use a hypothesized link from receiver variance to vocal transition information and then to response probability. The public recordings include one waveform example per call type. An earlier sea-surface archive provides call codes and behavioral context \cite{earliersurface}. An independent acoustic validation needs waveform or spectral records linked to all three labels and acquisition groups. Data02 provides no verified stimulus order, so presentation-order and carryover effects are unestimated. The \href{https://github.com/feiniao87968492-stack/apmcm-2026-penguin-communication/blob/aaaff78e98df91bc998fa1359171050e7b1967a8/docs/data-audit.md\#playback-design-and-order-recoverability}{versioned playback audit} documents the available design fields. The repository provides code and results. The specification records resampling counts and seeds for each analysis.
 
 \begin{thebibliography}{9}
 \bibitem{problem} APMCM Organizing Committee. 2026 APMCM Problem C, \emph{Acoustic Communication and Playback Responses of African Penguins at Sea}. Contest statement and attachments, 2026.
@@ -134,6 +138,7 @@ Poppler 24.04.0 was used to inspect the PDF.
 \lstinputlisting[caption={Stochastic atmospheric propagation}]{../mechanistic_propagation.py}
 \lstinputlisting[caption={Call-type interactions and group event times}]{../mechanistic_behavior.py}
 \lstinputlisting[caption={Vocal transition information and communication ranges}]{../mechanistic_q4.py}
+\lstinputlisting[caption={Paired sensitivity of the 30 s planning rule}]{../planning_sensitivity.py}
 \lstinputlisting[caption={Reproduction entry point}]{../main.py}
 \lstinputlisting[caption={Acoustic classification}]{../q1.py}
 \lstinputlisting[caption={Acoustic propagation}]{../q2.py}

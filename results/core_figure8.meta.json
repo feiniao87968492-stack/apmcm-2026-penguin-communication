@@ -1,0 +1,13 @@
+{
+  "data": "core_figure8.csv",
+  "draws": 10000,
+  "seed": 20261212,
+  "source": "planning_sensitivity.csv",
+  "reference": {
+    "noise_db": 3.0,
+    "transfer": 1.0,
+    "fidelity_floor": 0.5,
+    "response_floor": 0.5
+  },
+  "statistic": "Within-draw change in metres, median and 5th to 95th percentiles"
+}

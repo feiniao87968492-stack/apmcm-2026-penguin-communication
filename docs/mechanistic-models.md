@@ -1,6 +1,6 @@
 # Weather, vocal information and group response
 
-The analysis rules were fixed before fitting at [311c3c4](https://github.com/feiniao87968492-stack/apmcm-2026-problem-c/commit/311c3c4a1ae7db840a19205d5d3bd30355c15118). The full choices, scoring rules and seeds are in the [model specification](model-spec.md#weather-call-dependent-distance-and-response-mechanisms).
+The analysis rules were fixed before fitting at [311c3c4](https://github.com/feiniao87968492-stack/apmcm-2026-penguin-communication/commit/311c3c4a1ae7db840a19205d5d3bd30355c15118). The full choices, scoring rules and seeds are in the [model specification](model-spec.md#weather-call-dependent-distance-and-response-mechanisms).
 
 ## Q2 atmospheric variability
 

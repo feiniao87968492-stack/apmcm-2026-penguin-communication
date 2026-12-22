@@ -1,6 +1,6 @@
 # Round 1 independent numerical review
 
-**Reviewed versions** [Analysis and outputs at 5e7c49d](https://github.com/feiniao87968492-stack/apmcm-2026-problem-c/commit/5e7c49d), [frozen specification at 3a7b195](https://github.com/feiniao87968492-stack/apmcm-2026-problem-c/commit/3a7b195), and the historical baseline at 5f2639e.
+**Reviewed versions** [Analysis and outputs at 5e7c49d](https://github.com/feiniao87968492-stack/apmcm-2026-penguin-communication/commit/5e7c49d), [frozen specification at 3a7b195](https://github.com/feiniao87968492-stack/apmcm-2026-penguin-communication/commit/3a7b195), and the historical baseline at 5f2639e.
 
 **Verdict** PASS. The independent checks found no calculation or grouping discrepancy in the reviewed comparisons. I used standalone calculations from the original attachments and published tables, without importing project modeling modules.
 

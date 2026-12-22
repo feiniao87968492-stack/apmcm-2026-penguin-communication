@@ -1,0 +1,15 @@
+{
+  "data": "core_figure7.csv",
+  "draws": 10000,
+  "seed": 20261212,
+  "source": "planning_sensitivity.csv",
+  "statistic": "Median prefix radius (m)",
+  "floors": [
+    0.5,
+    0.5
+  ],
+  "support_m": [
+    20,
+    150
+  ]
+}

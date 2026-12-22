@@ -4,7 +4,7 @@ Reproducible analysis of acoustic communication and playback responses in Africa
 
 ## Reproduce
 
-Use Python 3.10 in a virtual environment and the contest attachment folder containing Data01 through Data11. The default run reproduces the core model comparisons, the selected Q2-to-Q4 route and Figures 1?6 with the frozen seeds. The three optional Supplementary 5 WAV files enable the measured-waveform summaries. Figure 5 reads the archived noise contrasts, which the WAV files reproduce through `--appendix5-noise`. The default also regenerates the paired duration, 30 s planning and external vigilance comparisons. To run only those comparisons with the released core tables, use `--playback-endpoints`. The default also runs the mechanistic models. Run them alone with `--mechanistic`. The same default route is available with `--core`. Use `--archived` for the previous full pipeline and its original outputs, or `--help` for named analyses.
+Use Python 3.10 in a virtual environment and the contest attachment folder containing Data01 through Data11. The default run reproduces the core model comparisons, the selected Q2-to-Q4 route and Figures 1–8 with the frozen seeds. The three optional Supplementary 5 WAV files enable the measured-waveform summaries. Figure 5 reads the archived noise contrasts, which the WAV files reproduce through `--appendix5-noise`. The default also regenerates the paired duration, 30 s planning and external vigilance comparisons. To run only those comparisons with the released core tables, use `--playback-endpoints`. The default also runs the mechanistic models. Run them alone with `--mechanistic`. The same default route is available with `--core`. Use `--archived` for the previous full pipeline and its original outputs, or `--help` for named analyses.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -14,6 +14,7 @@ python main.py --data "/path/to/C-attachments"
 Both the core and archived figures in `results/` have corresponding CSV and metadata files. To compile the English paper, run `pdflatex -halt-on-error main.tex` twice from `paper/`. Set the team number locally by defining `\TeamNumber` in `paper/team-local.tex` when preparing a team copy.
 
 - [English paper](paper/main.pdf)
+- [Section 6 and validation](gates/planning-sensitivity.md) · [675 call-specific results](results/planning_sensitivity.csv) · [Figure 7](results/core_figure7.pdf) · [Figure 8](results/core_figure8.pdf)
 - [Core Q1](docs/core-q1.md) ? [Core Q2](docs/core-q2.md) ? [Core Q3](docs/core-q3.md) ? [Core Q4 and reproduction](docs/core-q4.md)
 - [Weather, call-distance interactions, vocal information and group latency](docs/mechanistic-models.md)
 - [Frozen analysis assumptions and rationale](docs/model-spec.md)

@@ -260,3 +260,4 @@ def run(data, output):
     plot_radii(radii, joint, output)
     for name, table in outputs.items():
         table.to_csv(output / f"{name}.csv", index=False, lineterminator="\n")
+    return climate, risk, channel
